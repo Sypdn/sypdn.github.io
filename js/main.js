@@ -185,6 +185,16 @@ const PROJECTS = [
     github: ''
   },
   {
+    title: 'FrameJS',
+    desc: 'Aplikasi Android untuk mengubah animasi JavaScript menjadi video MP4, dengan editor kode, pratinjau langsung, serta pengaturan resolusi, FPS, bitrate, dan codec.',
+    categories: ['android'],
+    tags: ['Java', 'Android', 'WebView', 'MediaCodec'],
+    status: 'dikembangkan',
+    featured: false,
+    demo: '',
+    github: 'https://github.com/Sypdn/FrameJS'
+  },
+  {
     title: 'Website Profil Desa Wanasaba Daya',
     desc: 'Website profil untuk Desa Wanasaba Daya, Lombok Timur.',
     categories: ['web'],
@@ -193,6 +203,16 @@ const PROJECTS = [
     featured: false,
     demo: '',
     github: ''
+  },
+  {
+    title: 'Katalog Digital Tanaman Aku Hati',
+    desc: 'Website katalog tanaman dan bibit untuk kelompok Aku Hati di Desa Wanasaba Daya, dilengkapi pencarian katalog publik dan dashboard admin untuk mengelola data.',
+    categories: ['web'],
+    tags: ['PHP', 'MySQL', 'Responsive UI', 'Dashboard admin'],
+    status: 'dikembangkan',
+    featured: false,
+    demo: '',
+    github: 'https://github.com/Sypdn/Katalog-tanaman'
   },
   {
     title: 'ESP32 Home Automation',
@@ -212,7 +232,7 @@ const PROJECTS = [
     status: 'selesai',
     featured: false,
     demo: '',
-    github: ''
+    github: 'https://github.com/Sypdn/Keamanan-kendaraan-berrbasisESP32'
   },
   {
     title: 'ESP32 EQ Mixer Multi-channel',
