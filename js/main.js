@@ -155,16 +155,6 @@ const STATUS_LABEL = {
 
 const PROJECTS = [
   {
-    title: 'Aplikasi Pencatat Pengeluaran Bulanan',
-    desc: 'Aplikasi Android untuk mencatat pengeluaran dan pemasukan bulanan, lengkap dengan kategori, anggaran, laporan, dan dompet ganda (multi-wallet).',
-    categories: ['android'],
-    tags: ['Java', 'Android Studio', 'Multi-wallet'],
-    status: 'dikembangkan',
-    featured: true,
-    demo: '',
-    github: ''
-  },
-  {
     title: 'Aplikasi PAMDES: Tagihan Air Desa',
     desc: 'Aplikasi Android untuk tagihan air desa: tambah pengguna, tagihan bulanan, rekap bulanan, dan ekspor PDF, dengan antarmuka bergaya liquid glass.',
     categories: ['android'],
@@ -172,7 +162,7 @@ const PROJECTS = [
     status: 'selesai',
     featured: false,
     demo: '',
-    github: ''
+    github: 'https://github.com/Sypdn/PAMDES'
   },
   {
     title: 'Aplikasi UMKM',
@@ -182,7 +172,7 @@ const PROJECTS = [
     status: 'selesai',
     featured: false,
     demo: '',
-    github: ''
+    github: 'https://github.com/Sypdn/UMKM'
   },
   {
     title: 'FrameJS',
@@ -198,11 +188,11 @@ const PROJECTS = [
     title: 'Website Profil Desa Wanasaba Daya',
     desc: 'Website profil untuk Desa Wanasaba Daya, Lombok Timur.',
     categories: ['web'],
-    tags: ['Website', 'Profil desa'], // ganti dengan teknologi yang kamu pakai
+    tags: ['PHP', 'Website profil desa'],
     status: 'selesai',
     featured: false,
     demo: '',
-    github: ''
+    github: 'https://github.com/Sypdn/Wanasaba_Daya'
   },
   {
     title: 'Katalog Digital Tanaman Aku Hati',
@@ -215,16 +205,6 @@ const PROJECTS = [
     github: 'https://github.com/Sypdn/Katalog-tanaman'
   },
   {
-    title: 'ESP32 Home Automation',
-    desc: 'Kontrol lampu dan kipas lewat web server relay di ESP32, ditambah sistem pemantauan tandon air.',
-    categories: ['iot'],
-    tags: ['ESP32', 'C/C++', 'Relay', 'Web server'],
-    status: 'dikembangkan',
-    featured: true,
-    demo: '',
-    github: ''
-  },
-  {
     title: 'Sistem Keamanan Kendaraan ESP32',
     desc: 'Sistem keamanan kendaraan berbasis ESP32 dengan sensor getaran, GPS, dan relay pemutus tegangan.',
     categories: ['iot'],
@@ -235,64 +215,14 @@ const PROJECTS = [
     github: 'https://github.com/Sypdn/Keamanan-kendaraan-berrbasisESP32'
   },
   {
-    title: 'ESP32 EQ Mixer Multi-channel',
-    desc: 'Equalizer dan mixer multi-channel berbasis ESP32 yang dikendalikan lewat WiFi.',
-    categories: ['iot', 'audio'],
-    tags: ['ESP32', 'WiFi', 'DSP'],
-    status: 'rencana',
-    featured: false,
-    demo: '',
-    github: ''
-  },
-  {
-    title: 'Python System Equalizer',
-    desc: 'Equalizer real-time yang menangkap audio sistem lewat loopback, dengan EQ N-band (7/16/32 band) dan mixer 4-band.',
-    categories: ['audio'],
-    tags: ['Python', 'DSP', 'Real-time'],
-    status: 'dikembangkan',
-    featured: false,
-    demo: '',
-    github: ''
-  },
-  {
-    title: 'DLMS: Tool DSP di Browser',
-    desc: 'Tool pemrosesan sinyal digital yang berjalan sepenuhnya di browser, dibangun dengan Web Audio API.',
-    categories: ['audio', 'web'],
-    tags: ['JavaScript', 'Web Audio API', 'DSP'],
-    status: 'dikembangkan',
-    featured: true,
-    demo: '',
-    github: ''
-  },
-  {
-    title: 'Hi-Res Audio Verifier',
-    desc: 'Aplikasi Android root untuk memeriksa apakah audio keluar bit-perfect atau di-resample oleh sistem.',
-    categories: ['android', 'audio'],
-    tags: ['Java', 'Android Studio', 'libsu', 'Root'],
-    status: 'rencana',
-    featured: false,
-    demo: '',
-    github: ''
-  },
-  {
-    title: 'Patch Video 1080p60 untuk TikTok Studio',
-    desc: 'Tool web sisi klien (ffmpeg.wasm) untuk mem-patch video ke 1080p 60fps sebelum diunggah lewat TikTok Studio web, supaya degradasi akibat transcoding ulang minim.',
-    categories: ['web'],
-    tags: ['JavaScript', 'ffmpeg.wasm', 'Client-side'],
-    status: 'dikembangkan',
-    featured: false,
-    demo: '',
-    github: ''
-  },
-  {
-    title: 'Sensor Kebersihan Air',
-    desc: 'Sensor pendeteksi kebersihan air, lanjutan dari proyek sensor pH tanah dengan Arduino Uno.',
+    title: 'Kontrol Tandon Air Otomatis — Kelompok Anomali',
+    desc: 'Sistem berbasis ESP32 untuk memantau level tandon dan mengontrol pompa otomatis, dengan telemetry MQTT ke ThingsBoard.',
     categories: ['iot'],
-    tags: ['Arduino Uno', 'Sensor', 'Kualitas air'],
-    status: 'rencana',
+    tags: ['ESP32', 'MQTT', 'ThingsBoard', 'Bun', 'TypeScript'],
+    status: 'dikembangkan',
     featured: false,
     demo: '',
-    github: ''
+    github: 'https://github.com/Sypdn/Project-Management-KLP_Anomali'
   }
 ];
 
